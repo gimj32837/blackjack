@@ -14,10 +14,14 @@ h1{
     text-shadow: 0 0 10px rgba(255, 215, 0, 0, 0.5);
 }
 
+h2{
+    margin: 15px 0;
+}
+
 #game-board{
     width: 80%;
     margin: 20px auto;
-    padding: 20px;
+    padding: 15px;
     background: rgba(0, 0, 0, 0.4);
     border: 2px solid #ffd700;
     border-radius: 20px;
@@ -25,20 +29,21 @@ h1{
 }
 
 section{
-    margin: 20px 0;
+    margin: 10px 0;
 }
 
 #dealer-cards,
 #player-cards{
-    min-height: 80px;
-    margin: 10px auto;
-    padding: 10px;
+    min-height: 60px;
+    margin: 5px auto;
+    padding: 5px;
     font-size: 28px;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
 }
 
 p{
     font-size: 20px;
+    margin: 5px 0;
 }
 
 #controls{
