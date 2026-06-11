@@ -103,3 +103,39 @@ button{
     color: black;
     font-weight: bold;
 }
+
+@media (max-width: 768px){
+    body{
+        padding: 10px;
+    }
+    h1{
+        font-size: 32px;
+    }
+
+    #game-board{
+        width: 95%;
+        padding: 15px;
+    }
+
+    #dealer-cards,
+    #player-cards{
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    button{
+        padding: 10px 15px;
+        font-size: 14px;
+        margin: 5px;
+    }
+
+    #result{
+        font-size: 24px;
+    }
+}
+
+#controls{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
